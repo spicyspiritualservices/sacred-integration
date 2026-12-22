@@ -1983,3 +1983,267 @@ footer {
 
 /* END OF BOOKING PAGE STYLING */
 
+
+/* ==========================================
+   23. SACRED CELESTIAL ATMOSPHERE
+   ========================================== */
+
+/* Dark sections that receive celestial effects */
+
+.home-page .hero,
+.home-page .floating-quote,
+.home-page .cta,
+.home-page .gift-section,
+.about-hero,
+.about-page .about-wrapper,
+.about-purpose,
+.about-approach,
+.booking-hero,
+.booking-page .book-section,
+.events-hero,
+.events-dark {
+  position: relative;
+  isolation: isolate;
+}
+
+/* ==========================================
+   DELICATE TWINKLING STARS
+   ========================================== */
+
+.home-page .hero::before,
+.home-page .floating-quote::before,
+.home-page .cta::before,
+.home-page .gift-section::before,
+.about-hero::before,
+.about-page .about-wrapper::before,
+.about-purpose::before,
+.about-approach::before,
+.booking-hero::before,
+.booking-page .book-section::before,
+.events-hero::before,
+.events-dark::before {
+
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+
+  background-image:
+
+    radial-gradient(
+      circle at 25px 35px,
+      rgba(255, 244, 218, .95) 1px,
+      rgba(212, 178, 123, .3) 2px,
+      transparent 5px
+    ),
+
+    radial-gradient(
+      circle at 95px 75px,
+      rgba(232, 211, 255, .85) 1px,
+      rgba(200, 180, 227, .3) 2px,
+      transparent 4px
+    ),
+
+    radial-gradient(
+      circle at 150px 130px,
+      rgba(255, 255, 255, .8) .6px,
+      transparent 1.5px
+    ),
+
+    radial-gradient(
+      circle at 70px 190px,
+      rgba(212, 178, 123, .95) 1px,
+      rgba(212, 178, 123, .2) 3px,
+      transparent 7px
+    );
+
+  background-size:
+    190px 230px,
+    290px 310px,
+    220px 270px,
+    370px 420px;
+
+  background-position:
+    0 0,
+    45px 70px,
+    100px 25px,
+    130px 170px;
+
+  opacity: .65;
+
+  animation:
+    sacredTwinkle 8s ease-in-out infinite alternate;
+
+}
+
+/* ==========================================
+   SOFT ETHEREAL GLOW
+   ========================================== */
+
+.home-page .hero::after,
+.home-page .cta::after,
+.home-page .gift-section::after,
+.about-hero::after,
+.about-purpose::after,
+.about-approach::after,
+.booking-hero::after,
+.events-hero::after,
+.events-dark::after {
+
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+
+  background:
+
+    radial-gradient(
+      ellipse at 12% 20%,
+      rgba(200, 180, 227, .15),
+      transparent 35%
+    ),
+
+    radial-gradient(
+      ellipse at 88% 75%,
+      rgba(212, 178, 123, .12),
+      transparent 30%
+    ),
+
+    radial-gradient(
+      ellipse at 50% 100%,
+      rgba(122, 104, 160, .16),
+      transparent 45%
+    );
+
+  opacity: .7;
+
+  animation:
+    sacredGlow 12s ease-in-out infinite alternate;
+
+}
+
+/* ==========================================
+   LUMINOUS CELESTIAL SYMBOLS
+   ========================================== */
+
+.moon-phases,
+.ornament,
+.gift-decoration,
+.gift-stars,
+.brand-mark,
+.course-symbol {
+
+  text-shadow:
+    0 0 8px rgba(212, 178, 123, .45),
+    0 0 20px rgba(212, 178, 123, .2);
+
+}
+
+/* Subtle glow around the portrait */
+
+.home-page .intro-image img,
+.about-page .about-photo img {
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, .25),
+    0 0 25px rgba(212, 178, 123, .14);
+
+}
+
+/* ==========================================
+   CELESTIAL ANIMATIONS
+   ========================================== */
+
+@keyframes sacredTwinkle {
+
+  0% {
+    opacity: .35;
+  }
+
+  50% {
+    opacity: .8;
+  }
+
+  100% {
+    opacity: .5;
+  }
+
+}
+
+@keyframes sacredGlow {
+
+  0% {
+    opacity: .45;
+  }
+
+  100% {
+    opacity: .85;
+  }
+
+}
+
+/* ==========================================
+   MOBILE ADJUSTMENTS
+   ========================================== */
+
+@media (max-width: 600px) {
+
+  .home-page .hero::before,
+  .about-hero::before,
+  .booking-hero::before,
+  .events-hero::before {
+
+    background-size:
+      150px 190px,
+      230px 250px,
+      180px 220px,
+      300px 350px;
+
+  }
+
+}
+
+/* ==========================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .home-page .hero::before,
+  .home-page .floating-quote::before,
+  .home-page .cta::before,
+  .home-page .gift-section::before,
+  .about-hero::before,
+  .about-page .about-wrapper::before,
+  .about-purpose::before,
+  .about-approach::before,
+  .booking-hero::before,
+  .booking-page .book-section::before,
+  .events-hero::before,
+  .events-dark::before {
+
+    animation: none;
+    opacity: .6;
+
+  }
+
+  .home-page .hero::after,
+  .home-page .cta::after,
+  .home-page .gift-section::after,
+  .about-hero::after,
+  .about-purpose::after,
+  .about-approach::after,
+  .booking-hero::after,
+  .events-hero::after,
+  .events-dark::after {
+
+    animation: none;
+    opacity: .6;
+
+  }
+
+}
+
+/* END OF CELESTIAL STYLING */
