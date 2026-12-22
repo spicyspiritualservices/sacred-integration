@@ -1566,3 +1566,420 @@ footer {
 }
 
 /* END OF ABOUT PAGE STYLING */
+
+
+/* ==========================================
+   22. SACRED INTEGRATION — BOOKING PAGE
+   ========================================== */
+
+.booking-main {
+  width: 100%;
+}
+
+/* BOOKING HERO */
+
+.booking-hero {
+  padding: 64px 24px 42px;
+  text-align: center;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 20%,
+      rgba(122, 104, 160, 0.25),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      var(--midnight),
+      var(--deep-violet)
+    );
+}
+
+.booking-hero h1 {
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  color: var(--ivory);
+  margin-bottom: 12px;
+}
+
+.booking-tagline {
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+  font-style: italic;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.booking-intro {
+  max-width: 680px;
+  margin: 0 auto 18px;
+  font-size: 1.1rem;
+  color: var(--ivory);
+}
+
+.booking-instructions {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* CATEGORY SECTION */
+
+.booking-page .book-section {
+  padding: 12px 0 48px;
+}
+
+.booking-page .booking-grid {
+  max-width: 1150px;
+  gap: 24px;
+  margin: 36px auto;
+  align-items: start;
+}
+
+/* CATEGORY CARDS */
+
+.booking-page .booking-category {
+  background: var(--ivory);
+  color: var(--ink);
+  border: 1px solid rgba(212, 178, 123, 0.65);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 24px;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.booking-page .booking-category:hover {
+  background: var(--paper);
+  box-shadow: 0 8px 25px rgba(212, 178, 123, 0.12);
+}
+
+.booking-page .category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+  cursor: pointer;
+}
+
+.category-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.category-symbol {
+  font-size: 2rem;
+  color: var(--gold-dark);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.booking-page .category-header h3 {
+  font-size: 1.6rem;
+  color: var(--plum);
+  margin-bottom: 5px;
+}
+
+.category-description {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--deep-violet);
+  margin: 0;
+}
+
+.chevron {
+  font-size: 2rem;
+  color: var(--gold-dark);
+  line-height: 1;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.booking-page .booking-category.open .chevron {
+  transform: rotate(90deg);
+}
+
+.booking-page .category-body {
+  padding-top: 16px;
+  margin-top: 18px;
+  border-top: 1px solid rgba(128, 86, 37, 0.25);
+  cursor: auto;
+}
+
+/* INDIVIDUAL SESSION CARDS */
+
+.booking-page .session-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid #dfd2df;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 12px 0;
+}
+
+.booking-page .session-card > div {
+  min-width: 0;
+}
+
+.booking-page .session-card h4 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 0 0 8px;
+  color: var(--plum);
+}
+
+.booking-page .session-card p {
+  font-size: 0.9rem;
+  color: var(--gold-dark);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* FEATURED 2027 OUTLOOK READING */
+
+.featured-session {
+  border-color: var(--gold) !important;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fffaf6,
+      #eee1ec
+    ) !important;
+}
+
+/* FREE MENTORSHIP CONSULTATION */
+
+.consultation-card {
+  background: #eee1ec !important;
+  border-color: #b89aca !important;
+}
+
+.consultation-note {
+  color: var(--ink) !important;
+  margin-top: 8px !important;
+  font-size: 0.85rem !important;
+}
+
+.circle-note {
+  font-size: 0.85rem;
+  color: var(--deep-violet);
+  margin-top: 15px;
+}
+
+/* SESSION BUTTONS */
+
+.session-btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+
+  padding: 10px 20px;
+  min-height: 42px;
+
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  color: var(--ivory);
+  background: var(--plum);
+  border: 1px solid transparent;
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+
+.session-btn:hover {
+  background: var(--deep-violet);
+  transform: translateY(-2px);
+}
+
+/* BEFORE YOUR SESSION */
+
+.booking-guidance {
+  padding: 52px 24px;
+  text-align: center;
+  background: var(--ivory);
+  color: var(--ink);
+}
+
+.booking-guidance h2 {
+  color: var(--midnight);
+}
+
+.booking-guidance p {
+  max-width: 730px;
+  margin: 0 auto 18px;
+  line-height: 1.75;
+}
+
+.booking-guidance .ornament {
+  color: var(--gold-dark);
+  margin-top: 0;
+}
+
+.booking-guidance .secondary-button {
+  margin-top: 12px;
+  color: var(--plum);
+}
+
+/* SESSION DETAILS MODAL */
+
+.booking-page #sessionModal .modal-content {
+  position: relative;
+  width: min(100%, 600px);
+  padding: 36px 28px;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      var(--midnight),
+      var(--plum)
+    );
+
+  color: var(--ivory);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 70px rgba(0, 0, 0, 0.35);
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+
+  border: none;
+  background: transparent;
+  color: var(--gold);
+
+  font-size: 2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.modal-close:hover {
+  color: var(--ivory);
+}
+
+#modalTitle {
+  font-family: var(--font-heading);
+  color: var(--ivory);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  margin-bottom: 12px;
+}
+
+#modalMeta {
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+#modalDescription {
+  text-align: left;
+  color: var(--muted);
+  line-height: 1.75;
+  white-space: pre-line;
+  margin-bottom: 30px;
+}
+
+#modalBookBtn {
+  width: 100%;
+  padding: 14px 24px;
+  background: var(--blush);
+  color: var(--midnight);
+  font-size: 1rem;
+}
+
+#modalBookBtn:hover {
+  background: var(--ivory);
+}
+
+.booking-page .site-footer {
+  margin-top: 0;
+}
+
+/* BOOKING PAGE — TABLET */
+
+@media (max-width: 800px) {
+
+  .booking-page .booking-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-hero {
+    padding: 40px 20px 30px;
+  }
+
+}
+
+/* BOOKING PAGE — MOBILE */
+
+@media (max-width: 600px) {
+
+  .booking-page .booking-grid {
+    padding: 0 16px;
+    gap: 18px;
+    margin: 24px auto;
+  }
+
+  .booking-page .booking-category {
+    padding: 20px 16px;
+  }
+
+  .booking-page .category-header h3 {
+    font-size: 1.4rem;
+  }
+
+  .category-symbol {
+    font-size: 1.6rem;
+  }
+
+  .category-heading {
+    gap: 10px;
+  }
+
+  .category-description {
+    font-size: 0.85rem;
+  }
+
+  .booking-page .session-card {
+    padding: 15px;
+    gap: 10px;
+  }
+
+  .booking-page .session-card h4 {
+    font-size: 1rem;
+  }
+
+  .session-btn {
+    padding: 10px 15px;
+  }
+
+  .booking-guidance {
+    padding: 36px 18px;
+  }
+
+  .booking-page #sessionModal .modal-content {
+    padding: 36px 20px 24px;
+  }
+
+}
+
+/* END OF BOOKING PAGE STYLING */
+
