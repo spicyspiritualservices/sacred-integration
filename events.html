@@ -1,1 +1,1645 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Explore spiritual classes, private mentorships, practice circles and community gatherings with Sacred Integration and Ruthie.">
+
+  <title>
+    Events, Classes &amp; Mentorship | Sacred Integration
+  </title>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+
+    /* =================================
+       EVENTS PAGE STYLING
+       ================================= */
+
+    .events-main {
+      width: 100%;
+    }
+
+    .events-main h2 {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .events-main p,
+    .events-main li {
+      line-height: 1.75;
+    }
+
+    .events-hero {
+      text-align: center;
+      padding: 64px 24px 40px;
+
+      background:
+        radial-gradient(
+          ellipse at 15% 20%,
+          rgba(122,104,160,.25),
+          transparent 45%
+        ),
+        linear-gradient(
+          135deg,
+          var(--midnight),
+          var(--deep-violet)
+        );
+    }
+
+    .events-hero h1 {
+      font-size: clamp(2.3rem, 5vw, 4rem);
+      color: var(--ivory);
+      margin-bottom: 12px;
+    }
+
+    .events-tagline {
+      color: var(--gold);
+      font-size: 1.5rem;
+      font-style: italic;
+    }
+
+    .events-intro {
+      max-width: 760px;
+      margin: 16px auto;
+      text-align: center;
+    }
+
+    .events-jumpnav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .events-jumpnav a {
+      color: var(--ivory);
+      text-decoration: none;
+      border: var(--line);
+      border-radius: 30px;
+      padding: 8px 16px;
+      font-size: .9rem;
+    }
+
+    .events-jumpnav a:hover {
+      background: rgba(255,255,255,.1);
+      color: var(--gold);
+    }
+
+    .events-section {
+      padding: 60px 24px;
+      scroll-margin-top: 20px;
+    }
+
+    .events-light {
+      background: var(--ivory);
+      color: var(--ink);
+    }
+
+    .events-dark {
+      background:
+        linear-gradient(
+          135deg,
+          var(--midnight),
+          var(--plum)
+        );
+
+      color: var(--ivory);
+    }
+
+    .events-container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .events-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 26px;
+      margin-top: 30px;
+      align-items: start;
+    }
+
+    .events-card {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: var(--line);
+      box-shadow: var(--shadow);
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .events-card h3 {
+      font-size: 1.65rem;
+      color: var(--plum);
+    }
+
+    .events-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: contain;
+      background: var(--plum);
+    }
+
+    .events-main [hidden] {
+      display: none !important;
+    }
+
+    .events-content {
+      padding: 26px;
+    }
+
+    .course-tagline {
+      color: var(--gold-dark);
+      font-style: italic;
+    }
+
+    .featured-event {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      background: var(--paper);
+      border: var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      align-items: center;
+      margin-top: 30px;
+    }
+
+    .featured-event img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .featured-event h3 {
+      font-size: clamp(1.8rem,3vw,2.5rem);
+      color: var(--plum);
+    }
+
+    .event-details {
+      list-style: none;
+      padding: 0;
+      margin: 24px 0;
+    }
+
+    .event-details li {
+      padding: 8px 0;
+      border-bottom: 1px solid #e2d4df;
+    }
+
+    .event-label {
+      color: var(--gold-dark);
+      font-style: italic;
+      font-size: .95rem;
+    }
+
+    .events-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 46px;
+      padding: 12px 24px;
+      margin-top: 10px;
+      border-radius: 30px;
+      border: 1px solid transparent;
+      background: var(--plum);
+      color: var(--ivory);
+      text-decoration: none;
+      font-weight: 600;
+      text-align: center;
+      transition: background .2s, transform .2s;
+    }
+
+    .events-button:hover {
+      background: var(--deep-violet);
+      transform: translateY(-2px);
+    }
+
+    .events-dark .events-button {
+      background: var(--blush);
+      color: var(--midnight);
+    }
+
+    .events-dark .events-button:hover {
+      background: var(--ivory);
+    }
+
+    .learning-card {
+      padding: 32px;
+      text-align: center;
+      background: var(--deep-violet);
+      color: var(--ivory);
+      border: var(--line);
+      border-radius: var(--radius);
+    }
+
+    .learning-card h3 {
+      color: var(--ivory);
+      font-size: 1.75rem;
+    }
+
+    .learning-card .course-tagline,
+    .learning-card .price {
+      color: var(--gold);
+    }
+
+    .course-symbol {
+      display: block;
+      color: var(--gold);
+      font-size: 2rem;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      font-size: 2rem;
+      color: var(--gold-dark);
+      margin: 18px 0 0;
+      line-height: 1.2;
+    }
+
+    .small {
+      font-size: .85rem;
+      opacity: .9;
+    }
+
+    .course-meta {
+      color: var(--deep-violet);
+      font-size: .95rem;
+    }
+
+    .events-main details {
+      border-block: 1px solid #ddcddd;
+      padding: 14px 0;
+      margin: 22px 0;
+    }
+
+    .events-main summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--plum);
+    }
+
+    .events-main details h4 {
+      margin: 20px 0 10px;
+      color: var(--ink);
+    }
+
+    .events-main details ul {
+      padding-left: 20px;
+    }
+
+    .events-main details li {
+      margin-bottom: 6px;
+    }
+
+    .events-panel {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 32px 24px;
+      text-align: center;
+      border: var(--line);
+      border-radius: var(--radius);
+    }
+
+    .community-panel {
+      margin-top: 30px;
+      background: var(--deep-violet);
+    }
+
+    .community-panel h3 {
+      color: var(--gold);
+    }
+
+    .events-page .site-footer {
+      margin-top: 0;
+    }
+
+    /* =================================
+       TABLET & MOBILE
+       ================================= */
+
+    @media (max-width: 800px) {
+
+      .events-grid,
+      .featured-event {
+        grid-template-columns: 1fr;
+      }
+
+      .events-section {
+        padding: 42px 20px;
+      }
+
+    }
+
+    @media (max-width: 600px) {
+
+      .events-hero {
+        padding: 40px 18px 28px;
+      }
+
+      .events-section {
+        padding: 36px 18px;
+      }
+
+      .events-content,
+      .learning-card,
+      .events-panel {
+        padding: 22px;
+      }
+
+      .events-jumpnav {
+        gap: 8px;
+      }
+
+      .events-jumpnav a {
+        font-size: .8rem;
+        padding: 8px 12px;
+      }
+
+      .events-button {
+        display: flex;
+        width: 100%;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .events-main *,
+      .events-main *::before,
+      .events-main *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body class="events-page">
+
+  <!-- =================================
+       NAVIGATION
+       ================================= -->
+
+  <header class="site-header">
+
+    <a href="index.html"
+       class="brand"
+       aria-label="Sacred Integration with Ruthie — Home">
+
+      <span class="brand-mark" aria-hidden="true">
+        ✧
+      </span>
+
+      <span class="brand-wordmark">
+        Sacred Integration
+        <span>with Ruthie</span>
+      </span>
+
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="Contact.html">Contact</a>
+
+      <a href="events.html" aria-current="page">
+        Events &amp; Classes
+      </a>
+
+      <a href="book.html">Book a Session</a>
+
+      <a href="index.html#gift-certificates">
+        Gift Certificates
+      </a>
+
+      <a href="Termsandagreements.html">
+        Terms &amp; Agreements
+      </a>
+
+    </nav>
+
+  </header>
+
+  <main class="events-main">
+
+    <!-- =================================
+         PAGE INTRODUCTION
+         ================================= -->
+
+    <section class="events-hero">
+
+      <div class="moon-phases" aria-hidden="true">
+        ☾ ✧ ◕ ● ◔ ✧ ☽
+      </div>
+
+      <h1>Events, Classes &amp; Mentorship</h1>
+
+      <p class="events-tagline">
+        Explore. Evolve. Embody.
+      </p>
+
+      <div class="ornament" aria-hidden="true">
+        ✦
+      </div>
+
+      <p class="events-intro">
+
+        Spiritual growth is not about becoming someone
+        else. It is about discovering who you are,
+        honoring your journey and creating a deeper
+        connection with yourself, Spirit and the world
+        around you.
+
+      </p>
+
+      <p class="events-intro">
+
+        Whether you are beginning your spiritual journey,
+        developing your intuitive abilities or seeking
+        meaningful community, there is space for you here.
+
+      </p>
+
+      <nav class="events-jumpnav"
+           aria-label="Explore events and education">
+
+        <a href="#upcoming-events">Upcoming Events</a>
+
+        <a href="#group-classes">Learn</a>
+
+        <a href="#mentorships">Mentorship</a>
+
+        <a href="#practice-connect">Practice &amp; Connect</a>
+
+      </nav>
+
+    </section>
+
+    <!-- =================================
+         UPCOMING EVENTS
+         ================================= -->
+
+    <section class="events-section events-light"
+             id="upcoming-events">
+
+      <div class="events-container">
+
+        <h2>Upcoming Events</h2>
+
+        <p class="events-intro">
+
+          Intentional gatherings for creativity,
+          connection and spiritual exploration.
+
+        </p>
+
+        <article class="featured-event">
+
+          <img
+            src="assets/IMAGES/BC6941BA-A15E-4CBF-8458-7A66E73210E8.png"
+            alt="Spirit Social Envision 2027 event flyer">
+
+          <div class="events-content">
+
+            <p class="event-label">
+              Complimentary Community Gathering
+            </p>
+
+            <h3>Spirit Social: Envision 2027</h3>
+
+            <p class="course-tagline">
+
+              Create with intention. Dream with purpose.
+
+            </p>
+
+            <p>
+
+              Join us for reflection, intention setting
+              and vision board creation as we welcome
+              the possibilities of a new year together.
+
+            </p>
+
+            <p>
+
+              Physical and digital vision boards are
+              both welcome. Bring your supplies, your
+              favorite beverage and yourself!
+
+            </p>
+
+            <ul class="event-details">
+
+              <li>
+                <strong>Date:</strong>
+                Thursday, January 7, 2027
+              </li>
+
+              <li>
+                <strong>Time:</strong>
+                8:00–10:00 PM EST
+              </li>
+
+              <li>
+                <strong>Location:</strong>
+                Virtual gathering via Zoom
+              </li>
+
+              <li>
+                <strong>Admission:</strong>
+                Free
+              </li>
+
+            </ul>
+
+            <a
+              href="https://app.acuityscheduling.com/schedule.php?owner=38371407&amp;appointmentType=101560622"
+              class="events-button"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Reserve Your Free Spot
+              <span aria-hidden="true">→</span>
+
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         GROUP LEARNING EXPERIENCES
+         ================================= -->
+
+    <section class="events-section events-dark"
+             id="group-classes">
+
+      <div class="events-container">
+
+        <h2>Group Learning Experiences</h2>
+
+        <p class="events-intro">
+
+          Immersive multi-week experiences for spiritual
+          exploration, personal growth and meaningful
+          connection.
+
+        </p>
+
+        <div class="events-grid">
+
+          <!-- SHADOW WORK 101 -->
+
+          <article class="learning-card">
+
+            <span class="course-symbol" aria-hidden="true">
+              ☾
+            </span>
+
+            <p class="course-tagline">
+              Coming in 2027
+            </p>
+
+            <h3>Shadow Work 101</h3>
+
+            <p class="course-tagline">
+              The Journey Back to Wholeness
+            </p>
+
+            <p>
+
+              A compassionate exploration of unconscious
+              patterns, limiting beliefs and self-acceptance.
+
+            </p>
+
+            <p>
+
+              6 weeks · Two-hour weekly classes
+              <br>
+              Limited to six participants
+
+            </p>
+
+            <p class="price">$222</p>
+
+            <p>Enrollment details coming soon</p>
+
+            <p class="small">
+
+              All exercises are optional.
+              This is spiritual education and personal
+              development, not psychotherapy or
+              trauma treatment.
+
+            </p>
+
+          </article>
+
+          <!-- FOUNDATIONS OF SPIRITUALITY -->
+
+          <article class="learning-card">
+
+            <span class="course-symbol" aria-hidden="true">
+              ✧
+            </span>
+
+            <p class="course-tagline">
+              Coming in 2027
+            </p>
+
+            <h3>Foundations of Spirituality</h3>
+
+            <p class="course-tagline">
+              Discover. Connect. Cultivate.
+            </p>
+
+            <p>
+
+              Explore grounding, energy awareness,
+              chakras, intuition, discernment and
+              the development of an authentic
+              spiritual practice.
+
+            </p>
+
+            <p>
+
+              8 weeks · Two-hour weekly classes
+              <br>
+              Limited to eight participants
+
+            </p>
+
+            <p class="price">$333</p>
+
+            <p>Enrollment details coming soon</p>
+
+          </article>
+
+        </div>
+
+        <!-- THREE-DAY WORKSHOP -->
+
+        <div class="events-panel community-panel">
+
+          <h3>Spiritual Foundations Workshop</h3>
+
+          <p>
+
+            A three-day intensive exploring foundational
+            spiritual principles, discernment, personal
+            awareness and sustainable spiritual practice.
+
+          </p>
+
+          <p>
+            Registration details coming soon.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         PRIVATE MENTORSHIPS
+         ================================= -->
+
+    <section class="events-section events-light"
+             id="mentorships">
+
+      <div class="events-container">
+
+        <h2>Private Mentorships</h2>
+
+        <p class="events-intro course-tagline">
+
+          Your journey. Your pace. Your spiritual evolution.
+
+        </p>
+
+        <p class="events-intro">
+
+          Personalized one-on-one learning experiences
+          designed to strengthen self-trust, cultivate
+          discernment and support authentic spiritual
+          development through weekly, one-hour sessions.
+
+        </p>
+
+        <div class="events-grid">
+
+          <!-- MEDITATION MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/DBB43AC3-0936-4AD2-9E9E-7DDAEB965730.png"
+              alt="Meditation Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Meditation Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Cultivate Presence. Discover Stillness.
+                Connect Within.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Develop a meaningful, accessible and
+                sustainable meditation practice.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>Meditation and mindfulness</li>
+                  <li>Grounding and centering</li>
+                  <li>Conscious breathing</li>
+                  <li>Navigating distractions</li>
+                  <li>Body awareness and visualization</li>
+                  <li>Meditation styles</li>
+                  <li>Presence and self-awareness</li>
+                  <li>Creating a personalized routine</li>
+                </ul>
+
+                <p>
+                  Includes 8 weekly, one-hour private sessions.
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- EMPATH 101 -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/E60CD593-714C-447F-8440-0805CB7C3BBA.png"
+              alt="Empath 101 course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Empath 101</h3>
+
+              <p class="course-tagline">
+
+                Embrace Your Sensitivity. Establish
+                Boundaries. Reclaim Your Energy.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Understand your emotional and energetic
+                sensitivity while developing practical
+                tools to honor your needs.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>Empathy and energetic sensitivity</li>
+                  <li>Emotional overwhelm</li>
+                  <li>Differentiating your emotions from others</li>
+                  <li>Grounding and protection</li>
+                  <li>Healthy boundaries</li>
+                  <li>Emotional regulation</li>
+                  <li>People-pleasing</li>
+                  <li>Sustainable self-care</li>
+                </ul>
+
+                <p>
+                  Includes 8 weekly, one-hour private sessions.
+                </p>
+
+                <p class="small">
+
+                  Spiritual education and personal development,
+                  not a substitute for mental health care.
+
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- ANGELOLOGY MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/1C2B9FF5-6F3C-4E1C-A8D7-164A95A5A13A.png"
+              alt="Angelology Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Angelology Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Explore the Divine. Deepen Your
+                Connection. Cultivate Discernment.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Explore angelic spirituality, communication
+                and devotion through education and
+                personal practice.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>History of angelology</li>
+                  <li>Angelic hierarchies</li>
+                  <li>Archangels</li>
+                  <li>Symbolism and correspondences</li>
+                  <li>Prayer, invocation and devotion</li>
+                  <li>Meditation and intuitive exploration</li>
+                  <li>Discernment</li>
+                  <li>Personal devotional practice</li>
+                </ul>
+
+                <p>
+                  Includes 8 weekly, one-hour private sessions.
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- SHADOW WORK MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/D0F415B4-1DC1-4167-8935-80317D9BAC99.png"
+              alt="Shadow Work Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Shadow Work Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Explore the Unseen. Embrace the Self.
+                Cultivate Wholeness.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Explore unconscious patterns and
+                conditioned beliefs through compassionate,
+                individualized self-reflection.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>Understanding the shadow</li>
+                  <li>Unconscious patterns</li>
+                  <li>Emotional triggers</li>
+                  <li>Inherited narratives</li>
+                  <li>Projection and resistance</li>
+                  <li>Shame and self-acceptance</li>
+                  <li>The golden shadow</li>
+                  <li>Self-compassion and integration</li>
+                </ul>
+
+                <p>
+
+                  Includes 8 weekly, one-hour private sessions.
+
+                </p>
+
+                <p class="small">
+
+                  All exercises are optional.
+                  This is spiritual education and
+                  personal development, not psychotherapy
+                  or trauma treatment.
+
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- INNER CHILD MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/13798DA0-A5CD-4D4F-BFBA-79FE046ABF8E.png"
+              alt="Inner Child Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Inner Child Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Reconnect. Nurture. Reclaim Your Joy.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Reconnect with your younger self through
+                compassionate reflection, curiosity and
+                intentional self-exploration.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>Understanding the inner child</li>
+                  <li>Childhood conditioning</li>
+                  <li>Unmet emotional needs</li>
+                  <li>Present-day patterns</li>
+                  <li>Compassionate reparenting</li>
+                  <li>Self-validation and boundaries</li>
+                  <li>Creativity and play</li>
+                  <li>Self-compassion</li>
+                </ul>
+
+                <p>
+                  Includes 8 weekly, one-hour private sessions.
+                </p>
+
+                <p class="small">
+
+                  All exercises are optional.
+                  You need not revisit painful memories.
+                  This is not psychotherapy or trauma treatment.
+
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- SPIRITUAL MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/A95BB0A6-8E88-4BAE-8DDF-575461A2CE19.png"
+              alt="Spiritual Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Spiritual Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Discover Your Path. Trust Your Intuition.
+                Cultivate Connection.
+
+              </p>
+
+              <p class="course-meta">
+                4 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Build a grounded spiritual foundation
+                through personalized guidance, practical
+                tools and meaningful exploration.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>Personal beliefs</li>
+                  <li>Grounding and centering</li>
+                  <li>Energy through a spiritual framework</li>
+                  <li>Chakras</li>
+                  <li>Intuition and discernment</li>
+                  <li>Cleansing and protection</li>
+                  <li>Tools and rituals</li>
+                  <li>Personal spiritual routine</li>
+                </ul>
+
+                <p>
+                  Includes 4 weekly, one-hour private sessions.
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- REIKI MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/3EB0AB13-8551-4E23-8A8D-9C4E242427AB.png"
+              alt="Reiki Mentorship and Certification course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Reiki Mentorship &amp; Certification</h3>
+
+              <p class="course-tagline">
+
+                Deepen Your Practice. Honor the Energy.
+                Lead with Intention.
+
+              </p>
+
+              <p class="course-meta">
+                6 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Explore Reiki Levels I, II and III,
+                including all three attunements and
+                a certificate upon successful completion.
+
+              </p>
+
+              <p class="price">$333</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+
+                  <li>
+
+                    Level I: history, principles, hand
+                    positions, self-Reiki and attunement.
+
+                  </li>
+
+                  <li>
+
+                    Level II: symbols, distance Reiki,
+                    sessions for others, consent and attunement.
+
+                  </li>
+
+                  <li>
+
+                    Level III: advanced teachings,
+                    techniques, ethics and attunement.
+
+                  </li>
+
+                  <li>
+
+                    Individualized guidance and
+                    completion certificate.
+
+                  </li>
+
+                </ul>
+
+                <p>
+                  Includes 6 weekly, one-hour private sessions.
+                </p>
+
+                <p class="small">
+
+                  Reiki is a complementary spiritual practice,
+                  not medical or mental health treatment.
+                  Certification is not medical licensure.
+
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+          <!-- TAROT MENTORSHIP -->
+
+          <article class="events-card">
+
+            <img
+              src="assets/IMAGES/3D646026-CAB3-4102-97CF-BE84E8F32F1C.png"
+              alt="Tarot Mentorship course cover"
+              loading="lazy">
+
+            <div class="events-content">
+
+              <h3>Tarot Mentorship</h3>
+
+              <p class="course-tagline">
+
+                Understand the Cards. Trust Your
+                Intuition. Read with Confidence.
+
+              </p>
+
+              <p class="course-meta">
+                8 weeks · Private mentorship
+              </p>
+
+              <p>
+
+                Move beyond memorizing card meanings
+                and develop an authentic reading style
+                rooted in knowledge and intuition.
+
+              </p>
+
+              <p class="price">$300</p>
+
+              <p class="small">Total program investment</p>
+
+              <details>
+
+                <summary>Explore This Mentorship</summary>
+
+                <h4>What We'll Explore</h4>
+
+                <ul>
+                  <li>History and structure</li>
+                  <li>Major Arcana and the Fool's Journey</li>
+                  <li>Minor Arcana and elements</li>
+                  <li>Numerology and court cards</li>
+                  <li>Symbolism and reversals</li>
+                  <li>Intuitive interpretation</li>
+                  <li>Card combinations and spreads</li>
+                  <li>Meaningful questions</li>
+                  <li>Reading for yourself and others</li>
+                  <li>Bias, discernment and ethics</li>
+                </ul>
+
+                <p>
+                  Includes 8 weekly, one-hour private sessions.
+                </p>
+
+                <p class="small">
+
+                  Tarot is for spiritual exploration and
+                  reflection, not professional medical,
+                  legal, psychological or financial advice.
+
+                </p>
+
+              </details>
+
+              <a class="events-button" href="#consultation">
+
+                Begin Your Journey
+
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         FREE MENTORSHIP CONSULTATION
+         ================================= -->
+
+    <section class="events-section events-dark"
+             id="consultation">
+
+      <div class="events-panel">
+
+        <div class="ornament" aria-hidden="true">
+          ✧
+        </div>
+
+        <h2>Not Sure Where to Begin?</h2>
+
+        <p class="events-tagline">
+
+          Your journey is your own.
+
+        </p>
+
+        <p>
+
+          During our complimentary mentorship
+          consultation, we'll explore your goals,
+          experiences and intentions to discover
+          which mentorship aligns with your journey.
+
+        </p>
+
+        <p>
+
+          No pressure. No commitment.
+          Just an honest conversation.
+
+        </p>
+
+        <a
+          href="https://app.acuityscheduling.com/schedule.php?owner=38371407&amp;appointmentType=92392405"
+          class="events-button"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Book a Free Consultation
+          <span aria-hidden="true">→</span>
+
+        </a>
+
+        <p class="small" style="margin-top:14px;">
+
+          Complimentary 15-minute consultation
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- =================================
+         PRACTICE AND COMMUNITY
+         ================================= -->
+
+    <section class="events-section events-light"
+             id="practice-connect">
+
+      <div class="events-container">
+
+        <h2>Practice &amp; Connect</h2>
+
+        <p class="events-intro">
+
+          Create meaningful connections while exploring
+          and developing your spirituality alongside others.
+
+        </p>
+
+        <div class="events-grid">
+
+          <!-- PRACTICE CIRCLES -->
+
+          <article class="events-card events-content">
+
+            <h3>Spiritual Development Circles</h3>
+
+            <p>
+
+              Practice your intuitive abilities, build
+              confidence, exchange constructive feedback
+              and learn alongside a supportive community.
+
+            </p>
+
+            <p class="course-tagline">
+
+              Currently on holiday break
+
+            </p>
+
+            <p>
+
+              New circle dates will be announced
+              after the holidays.
+
+            </p>
+
+            <a
+              href="https://discord.gg/MzskNDSRKA"
+              class="events-button"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Stay Connected
+              <span aria-hidden="true">→</span>
+
+            </a>
+
+          </article>
+
+          <!-- THE STUDIO -->
+
+          <article class="events-card events-content"
+                   id="community">
+
+            <h3>The Studio</h3>
+
+            <p class="course-tagline">
+
+              Find Your People.
+
+            </p>
+
+            <p>
+
+              Spirituality doesn't have to be a solitary
+              journey. The Studio is a community for
+              authentic connection, spiritual exploration,
+              meaningful conversations, laughter and
+              collective growth.
+
+            </p>
+
+            <p>
+
+              Connect with others, share your experiences,
+              initiate discussions and practice together
+              at your own pace.
+
+            </p>
+
+            <a
+              href="https://discord.gg/MzskNDSRKA"
+              class="events-button"
+              target="_blank"
+              rel="noopener noreferrer">
+
+              Join The Studio
+              <span aria-hidden="true">→</span>
+
+            </a>
+
+            <p class="small" style="margin-top:14px;">
+
+              Free Discord community
+
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =================================
+       FOOTER
+       ================================= -->
+
+  <footer class="site-footer">
+
+    <a href="index.html" class="brand footer-brand">
+
+      <span class="brand-mark" aria-hidden="true">
+        ✧
+      </span>
+
+      <span class="brand-wordmark">
+
+        Sacred Integration
+        <span>with Ruthie</span>
+
+      </span>
+
+    </a>
+
+    <p class="footer-text">
+
+      © <span id="copyright-year">2026</span>
+      Sacred Integration with Ruthie —
+      All rights reserved.
+
+    </p>
+
+  </footer>
+
+  <!-- =================================
+       PAGE JAVASCRIPT
+       ================================= -->
+
+  <script>
+
+    // Automatically update the copyright year.
+
+    const copyrightYear =
+      document.getElementById("copyright-year");
+
+    if (copyrightYear) {
+
+      copyrightYear.textContent =
+        new Date().getFullYear();
+
+    }
+
+
+    // Hide images that have not been uploaded yet.
+
+    document.querySelectorAll(".events-main img")
+      .forEach(image => {
+
+        function hideMissingImage() {
+
+          image.hidden = true;
+
+          const featured =
+            image.closest(".featured-event");
+
+          if (featured) {
+
+            featured.style.gridTemplateColumns = "1fr";
+
+          }
+
+        }
+
+        image.addEventListener(
+          "error",
+          hideMissingImage
+        );
+
+        if (
+          image.complete &&
+          image.naturalWidth === 0
+        ) {
+
+          hideMissingImage();
+
+        }
+
+      });
+
+  </script>
+
+</body>
+
+</html>
+
