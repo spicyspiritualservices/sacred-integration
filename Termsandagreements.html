@@ -1,1 +1,952 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Review the terms, agreements, booking policies and professional boundaries of Sacred Integration with Ruthie.">
+
+  <title>
+    Terms &amp; Agreements | Sacred Integration
+  </title>
+
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <style>
+
+    /* =================================
+       TERMS & AGREEMENTS PAGE
+       ================================= */
+
+    .terms-main {
+      position: relative;
+      isolation: isolate;
+      padding: 0 24px 64px;
+
+      background:
+        radial-gradient(
+          ellipse at 15% 15%,
+          rgba(122,104,160,.25),
+          transparent 45%
+        ),
+        linear-gradient(
+          135deg,
+          var(--midnight),
+          var(--deep-violet)
+        );
+    }
+
+    /* CELESTIAL BACKGROUND */
+
+    .terms-main::before {
+
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+
+      background-image:
+
+        radial-gradient(
+          circle at 25px 35px,
+          rgba(255,244,218,.85) 1px,
+          transparent 4px
+        ),
+
+        radial-gradient(
+          circle at 95px 75px,
+          rgba(232,211,255,.75) 1px,
+          transparent 3px
+        );
+
+      background-size:
+        190px 230px,
+        290px 310px;
+
+      opacity: .5;
+
+      animation:
+        sacredTwinkle 8s ease-in-out infinite alternate;
+
+    }
+
+    /* HERO */
+
+    .terms-hero {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 64px 0 36px;
+      text-align: center;
+    }
+
+    .terms-hero h1 {
+      font-size: clamp(2.4rem,5vw,4rem);
+      color: var(--ivory);
+      margin-bottom: 14px;
+    }
+
+    .terms-tagline {
+      color: var(--gold);
+      font-style: italic;
+      font-size: clamp(1.2rem,2.5vw,1.6rem);
+    }
+
+    .terms-intro {
+      max-width: 760px;
+      margin: 0 auto;
+      line-height: 1.75;
+      color: var(--muted);
+    }
+
+    /* QUICK NAVIGATION */
+
+    .terms-nav {
+      max-width: 950px;
+      margin: 0 auto 32px;
+
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+
+    }
+
+    .terms-nav a {
+      color: var(--ivory);
+      border: var(--line);
+      border-radius: 30px;
+      text-decoration: none;
+      padding: 8px 15px;
+      font-size: .88rem;
+    }
+
+    .terms-nav a:hover {
+      color: var(--gold);
+      background: rgba(255,255,255,.08);
+    }
+
+    /* POLICY CARDS */
+
+    .terms-container {
+      max-width: 920px;
+      margin: 0 auto;
+      display: grid;
+      gap: 22px;
+    }
+
+    .policy-card {
+      background: var(--ivory);
+      color: var(--ink);
+      padding: 32px;
+      border: var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      scroll-margin-top: 24px;
+    }
+
+    .policy-card h2 {
+
+      color: var(--plum);
+
+      font-size:
+        clamp(1.5rem,3vw,2rem);
+
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+
+      border-bottom:
+        1px solid rgba(128,86,37,.25);
+
+    }
+
+    .policy-card h3 {
+      margin: 24px 0 10px;
+      color: var(--plum);
+      font-size: 1.2rem;
+    }
+
+    .policy-card p,
+    .policy-card li {
+      line-height: 1.8;
+    }
+
+    .policy-card ul {
+      padding-left: 22px;
+      margin: 12px 0 20px;
+    }
+
+    .policy-card li {
+      padding-left: 4px;
+      margin-bottom: 8px;
+    }
+
+    .policy-card li::marker {
+      color: var(--gold-dark);
+    }
+
+    .policy-card p:last-child,
+    .policy-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-card strong {
+      color: var(--plum);
+    }
+
+    .policy-highlight {
+      background: #eee2ed;
+      border-left: 3px solid var(--gold-dark);
+      padding: 16px 20px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+
+    /* CLOSING SECTION */
+
+    .terms-closing {
+      max-width: 750px;
+      margin: 40px auto 0;
+      text-align: center;
+      color: var(--ivory);
+    }
+
+    .terms-closing p {
+      color: var(--muted);
+    }
+
+    .terms-closing .primary-button {
+      margin-top: 10px;
+    }
+
+    .terms-page .site-footer {
+      margin-top: 0;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media (max-width: 600px) {
+
+      .terms-main {
+        padding: 0 18px 40px;
+      }
+
+      .terms-hero {
+        padding: 40px 0 28px;
+      }
+
+      .policy-card {
+        padding: 24px 20px;
+      }
+
+      .terms-nav {
+        gap: 8px;
+      }
+
+      .terms-nav a {
+        font-size: .8rem;
+        padding: 8px 12px;
+      }
+
+      .policy-highlight {
+        padding: 14px 16px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .terms-main::before {
+        animation: none;
+        opacity: .5;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body class="terms-page">
+
+  <!-- =================================
+       NAVIGATION
+       ================================= -->
+
+  <header class="site-header">
+
+    <a href="index.html"
+       class="brand"
+       aria-label="Sacred Integration with Ruthie — Home">
+
+      <span class="brand-mark" aria-hidden="true">
+        ✧
+      </span>
+
+      <span class="brand-wordmark">
+
+        Sacred Integration
+        <span>with Ruthie</span>
+
+      </span>
+
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+
+      <a href="about.html">About</a>
+
+      <a href="Contact.html">Contact</a>
+
+      <a href="events.html">Events &amp; Classes</a>
+
+      <a href="book.html">Book a Session</a>
+
+      <a href="index.html#gift-certificates">
+        Gift Certificates
+      </a>
+
+      <a href="Termsandagreements.html"
+         aria-current="page">
+
+        Terms &amp; Agreements
+
+      </a>
+
+    </nav>
+
+  </header>
+
+  <main class="terms-main">
+
+    <!-- =================================
+         PAGE INTRODUCTION
+         ================================= -->
+
+    <section class="terms-hero">
+
+      <div class="moon-phases" aria-hidden="true">
+        ☾ ✧ ◕ ● ◔ ✧ ☽
+      </div>
+
+      <h1>Terms &amp; Agreements</h1>
+
+      <p class="terms-tagline">
+
+        Mutual respect. Clear boundaries.
+        Intentional practice.
+
+      </p>
+
+      <div class="ornament" aria-hidden="true">
+        ✦
+      </div>
+
+      <p class="terms-intro">
+
+        These Terms &amp; Agreements outline the
+        policies, expectations and professional
+        boundaries that support my work and protect
+        the integrity of your experience with
+        Sacred Integration.
+
+      </p>
+
+      <p class="terms-intro">
+
+        Please review the following information
+        before booking any session, mentorship,
+        class or event.
+
+      </p>
+
+    </section>
+
+    <!-- =================================
+         POLICY NAVIGATION
+         ================================= -->
+
+    <nav class="terms-nav"
+         aria-label="Terms and policies">
+
+      <a href="#disclaimer">Disclaimer</a>
+
+      <a href="#confidentiality">Confidentiality</a>
+
+      <a href="#booking-policy">Booking &amp; Refunds</a>
+
+      <a href="#event-policy">Events &amp; Classes</a>
+
+      <a href="#mentorship-policy">Mentorship</a>
+
+      <a href="#recording-policy">Recording &amp; Consent</a>
+
+    </nav>
+
+    <div class="terms-container">
+
+      <!-- =================================
+           CLIENT DISCLAIMER
+           ================================= -->
+
+      <section class="policy-card" id="disclaimer">
+
+        <h2>Client Disclaimer</h2>
+
+        <p>
+
+          Spiritual readings, mentorship, mediumship,
+          Reiki, astrology and intuitive guidance
+          offered through Sacred Integration are
+          intended for personal insight, spiritual
+          exploration and empowerment.
+
+        </p>
+
+        <p>By booking, you acknowledge that:</p>
+
+        <ul>
+
+          <li>
+
+            These services are not a substitute
+            for professional medical, legal,
+            financial or psychological advice.
+
+          </li>
+
+          <li>
+
+            Any decisions you make based on a session
+            remain your personal responsibility.
+
+          </li>
+
+          <li>
+
+            Outcomes, predictions, spiritual connections
+            and intuitive impressions are not guaranteed.
+
+          </li>
+
+          <li>
+
+            You are booking a spiritual guidance
+            experience, not a result-based product.
+
+          </li>
+
+          <li>
+
+            You are 18 years of age or older,
+            or have parental or legal guardian consent.
+
+          </li>
+
+        </ul>
+
+        <div class="policy-highlight">
+
+          <strong>Personal Agency</strong>
+
+          <p style="margin-top:8px;">
+
+            You retain the right to use your own
+            discernment, question information presented
+            during a session and make decisions
+            independently.
+
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- =================================
+           CONFIDENTIALITY
+           ================================= -->
+
+      <section class="policy-card"
+               id="confidentiality">
+
+        <h2>Confidentiality Policy</h2>
+
+        <p>
+
+          Private sessions are treated with care,
+          discretion and respect for your privacy.
+
+        </p>
+
+        <p>
+
+          Your personal information, session details
+          and sensitive experiences will not be
+          intentionally disclosed to others without
+          your explicit written permission, except
+          where disclosure is required by law.
+
+        </p>
+
+        <h3>Mediumship Confidentiality</h3>
+
+        <p>
+
+          Mediumship sessions are held with particular
+          sensitivity. Names, memories, personal
+          experiences and messages involving loved
+          ones in Spirit will not be shared publicly
+          without your explicit consent.
+
+        </p>
+
+        <h3>Group Settings</h3>
+
+        <p>
+
+          Participants in group classes, workshops
+          and practice circles are expected to respect
+          the privacy of others and not share another
+          participant's personal experiences without
+          their permission.
+
+        </p>
+
+        <p>
+
+          While confidentiality is encouraged in
+          group settings, the conduct of other
+          participants cannot be guaranteed.
+
+        </p>
+
+      </section>
+
+      <!-- =================================
+           BOOKING AND REFUND POLICY
+           ================================= -->
+
+      <section class="policy-card"
+               id="booking-policy">
+
+        <h2>Booking, Cancellation &amp; Refund Policy</h2>
+
+        <div class="policy-highlight">
+
+          <strong>All Sales Are Final</strong>
+
+          <p style="margin-top:8px;">
+
+            Payments are non-refundable except where
+            a refund is required by applicable law.
+
+            Please ensure that your selected offering
+            is appropriate for your needs before booking.
+
+          </p>
+
+        </div>
+
+        <h3>Rescheduling</h3>
+
+        <p>
+
+          You may reschedule your appointment once,
+          provided that at least 24 hours' notice is given.
+
+        </p>
+
+        <h3>Cancellations</h3>
+
+        <p>
+
+          Payments for cancelled appointments
+          are non-refundable, subject to applicable law.
+
+        </p>
+
+        <h3>Late Arrivals and No-Shows</h3>
+
+        <p>
+
+          Arrivals more than 15 minutes late are
+          considered a no-show.
+
+        </p>
+
+        <h3>Emergency Exceptions</h3>
+
+        <p>
+
+          Genuine emergencies may qualify for
+          a one-time rescheduling exception.
+
+        </p>
+
+        <h3>Payment Disputes</h3>
+
+        <p>
+
+          If you have a concern regarding a payment
+          or service, you are encouraged to contact me
+          so that we can discuss the matter.
+
+        </p>
+
+        <p>
+
+          Fraudulent or abusive payment disputes may
+          result in restrictions on future bookings.
+
+          Nothing in this policy limits any lawful
+          consumer or payment dispute rights.
+
+        </p>
+
+      </section>
+
+      <!-- =================================
+           EVENTS AND CLASSES
+           ================================= -->
+
+      <section class="policy-card"
+               id="event-policy">
+
+        <h2>Event &amp; Class Policy</h2>
+
+        <p>
+
+          All event and class bookings are final,
+          subject to applicable law.
+
+        </p>
+
+        <h3>Attendance</h3>
+
+        <p>
+
+          Please arrive on time and participate
+          respectfully within your own comfort level.
+
+        </p>
+
+        <h3>Transfers</h3>
+
+        <p>
+
+          You may request to transfer your registered
+          spot to another participant when transfers
+          are permitted for the specific event.
+
+        </p>
+
+        <h3>Rescheduling</h3>
+
+        <p>
+
+          Individual participants cannot reschedule
+          a group event or class.
+
+        </p>
+
+        <h3>Event Cancellations</h3>
+
+        <p>
+
+          If I must cancel an event or class,
+          you will receive a new date or credit,
+          except where a refund is required
+          by applicable law.
+
+        </p>
+
+        <h3>Respectful Conduct</h3>
+
+        <p>
+
+          Disruptive, threatening or disrespectful
+          behavior may result in removal from the
+          event or class without a refund, subject
+          to applicable law.
+
+        </p>
+
+      </section>
+
+      <!-- =================================
+           MENTORSHIP AND PARTICIPATION
+           ================================= -->
+
+      <section class="policy-card"
+               id="mentorship-policy">
+
+        <h2>Mentorship &amp; Participation</h2>
+
+        <p>
+
+          Mentorship is intended to support personal
+          awareness, spiritual education, intuitive
+          development and authentic self-discovery.
+
+        </p>
+
+        <p>
+
+          My intention is to provide guidance,
+          education and practical tools that encourage
+          personal agency rather than dependency.
+
+        </p>
+
+        <h3>Voluntary Participation</h3>
+
+        <p>
+
+          You have the right to decline, modify
+          or discontinue participation in any
+          individual exercise, meditation, visualization
+          or reflective activity that does not feel
+          appropriate for you.
+
+        </p>
+
+        <p>
+
+          You are not required to share personal
+          experiences or revisit painful memories
+          in order to participate.
+
+        </p>
+
+        <h3>Scope of Mentorship</h3>
+
+        <p>
+
+          Spiritual mentorship is educational and
+          reflective in nature. It is not psychotherapy,
+          trauma treatment, medical treatment or
+          a substitute for professional mental health care.
+
+        </p>
+
+        <p>
+
+          Individual program expectations and agreements
+          may be discussed and established prior
+          to enrollment.
+
+        </p>
+
+      </section>
+
+      <!-- =================================
+           RECORDING AND CONTENT USE
+           ================================= -->
+
+      <section class="policy-card"
+               id="recording-policy">
+
+        <h2>Recording Release &amp; Content Use Agreement</h2>
+
+        <div class="policy-highlight">
+
+          <strong>Recording Is Optional</strong>
+
+          <p style="margin-top:8px;">
+
+            Consent to receive a spiritual service
+            does not automatically constitute consent
+            to being recorded or having your recording
+            shared publicly.
+
+          </p>
+
+        </div>
+
+        <h3>Consent to Record</h3>
+
+        <p>
+
+          Recording will only take place with
+          your explicit consent.
+
+          You may decline recording.
+
+        </p>
+
+        <h3>Usage Options</h3>
+
+        <p>
+
+          Where recording is agreed upon, you may
+          specify the permitted usage:
+
+        </p>
+
+        <ul>
+
+          <li>Personal use only</li>
+          <li>Anonymous use</li>
+          <li>Partial use</li>
+          <li>Full use</li>
+          <li>No recording</li>
+
+        </ul>
+
+        <h3>Model and Content Release</h3>
+
+        <p>
+
+          If you explicitly consent to the public
+          use of a recording, your likeness, voice
+          or approved content may be used in
+          marketing or educational materials
+          within the scope of your permission.
+
+        </p>
+
+        <p>
+
+          No financial compensation is provided
+          under this release.
+
+        </p>
+
+        <h3>Confidentiality</h3>
+
+        <p>
+
+          Sensitive personal information and
+          mediumship details will not be used
+          publicly without your explicit permission.
+
+        </p>
+
+        <h3>Ownership</h3>
+
+        <p>
+
+          Recordings produced by Sacred Integration
+          remain the intellectual property of
+          the business, subject to applicable law
+          and the agreed scope of consent.
+
+          Ownership does not override the limitations
+          of your recording or publication consent.
+
+        </p>
+
+        <h3>Revoking Consent</h3>
+
+        <p>
+
+          You may withdraw consent before the
+          relevant content is published.
+
+        </p>
+
+        <h3>Agreement</h3>
+
+        <p>
+
+          Recording and publication permissions
+          must be explicitly established rather
+          than assumed from your participation
+          in a session.
+
+        </p>
+
+      </section>
+
+    </div>
+
+    <!-- =================================
+         CLOSING AND CONTACT
+         ================================= -->
+
+    <section class="terms-closing">
+
+      <div class="ornament" aria-hidden="true">
+        ✧
+      </div>
+
+      <h2>Questions About These Policies?</h2>
+
+      <p>
+
+        If you have any questions or concerns,
+        please reach out before booking.
+
+        Clear communication and mutual understanding
+        are important parts of the experience.
+
+      </p>
+
+      <a href="Contact.html" class="primary-button">
+
+        Contact Ruthie
+        <span aria-hidden="true">→</span>
+
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- =================================
+       FOOTER
+       ================================= -->
+
+  <footer class="site-footer">
+
+    <a href="index.html" class="brand footer-brand">
+
+      <span class="brand-mark" aria-hidden="true">
+        ✧
+      </span>
+
+      <span class="brand-wordmark">
+
+        Sacred Integration
+        <span>with Ruthie</span>
+
+      </span>
+
+    </a>
+
+    <p class="footer-text">
+
+      © <span id="copyright-year">2026</span>
+      Sacred Integration with Ruthie —
+      All rights reserved.
+
+    </p>
+
+  </footer>
+
+  <script>
+
+    const year =
+      document.getElementById("copyright-year");
+
+    if (year) {
+
+      year.textContent =
+        new Date().getFullYear();
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+
