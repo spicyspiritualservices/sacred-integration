@@ -1190,3 +1190,379 @@ footer {
 
 /* END OF STYLESHEET */
 
+
+/* ==========================================
+   21. SACRED INTEGRATION — ABOUT PAGE
+   ========================================== */
+
+.about-main {
+  width: 100%;
+  overflow: hidden;
+}
+
+.about-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+/* ABOUT HERO */
+
+.about-hero {
+  text-align: center;
+  padding: 64px 24px 38px;
+
+  background:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(122, 104, 160, 0.24),
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      var(--midnight),
+      var(--deep-violet)
+    );
+}
+
+.about-hero h1 {
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  color: var(--ivory);
+  margin-bottom: 12px;
+}
+
+.about-tagline {
+  color: var(--gold);
+  font-style: italic;
+  font-size: clamp(1.3rem, 3vw, 1.85rem);
+  margin-bottom: 12px;
+}
+
+.about-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+/* PERSONAL JOURNEY */
+
+.about-page .about-wrapper {
+  padding: 48px 24px 64px;
+}
+
+.about-page .about-inner {
+  align-items: center;
+  gap: 50px;
+}
+
+.about-page .about-photo img {
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 38%;
+  border-radius: 200px 200px 16px 16px;
+  border: 1px solid var(--gold);
+  padding: 7px;
+}
+
+.about-page .about-intro {
+  padding: 32px;
+  background: var(--ivory);
+  color: var(--ink);
+}
+
+.about-page .about-intro h2 {
+  color: var(--plum);
+  margin-bottom: 24px;
+}
+
+.about-page .about-intro p {
+  line-height: 1.75;
+}
+
+/* PHILOSOPHY */
+
+.about-philosophy {
+  padding: 64px 24px;
+  text-align: center;
+  color: var(--ink);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 90%,
+      rgba(200, 180, 227, 0.36),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 10%,
+      rgba(212, 178, 123, 0.18),
+      transparent 40%
+    ),
+    var(--ivory);
+}
+
+.about-philosophy h2 {
+  color: var(--midnight);
+}
+
+.about-philosophy .ornament {
+  color: var(--gold-dark);
+  margin-top: 0;
+}
+
+.about-emphasis {
+  color: var(--gold-dark);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.5vw, 1.65rem);
+  margin: 24px auto 32px;
+}
+
+.about-philosophy p {
+  line-height: 1.8;
+}
+
+/* MISSION AND VISION */
+
+.about-purpose {
+  padding: 64px 24px;
+
+  background:
+    linear-gradient(
+      120deg,
+      var(--midnight),
+      var(--plum),
+      var(--deep-violet)
+    );
+}
+
+.about-purpose-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 28px;
+}
+
+.purpose-card {
+  padding: 34px;
+  border: var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 250, 246, 0.05);
+  text-align: center;
+}
+
+.purpose-card h2 {
+  color: var(--gold);
+}
+
+.purpose-card p {
+  line-height: 1.75;
+  color: var(--ivory);
+}
+
+.purpose-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* FIVE FOUNDATIONAL PILLARS */
+
+.pillars-section {
+  padding: 64px 24px;
+  background: var(--ivory);
+  color: var(--ink);
+  text-align: center;
+}
+
+.pillars-section h2 {
+  color: var(--midnight);
+}
+
+.pillars-intro {
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.pillars-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+
+.pillar-card {
+  flex: 0 1 calc((100% - 44px) / 3);
+  min-width: 0;
+  padding: 30px 24px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid rgba(128, 86, 37, 0.24);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
+}
+
+.pillar-card:hover {
+  transform: translateY(-4px);
+}
+
+.pillar-symbol {
+  display: block;
+  color: var(--gold-dark);
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+.pillar-card h3 {
+  font-size: 1.6rem;
+  color: var(--plum);
+}
+
+.pillar-card p {
+  font-size: 0.98rem;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* MY APPROACH */
+
+.about-approach {
+  padding: 64px 24px;
+
+  background:
+    radial-gradient(
+      ellipse at 90% 10%,
+      rgba(122, 104, 160, 0.24),
+      transparent 40%
+    ),
+    var(--plum);
+
+  color: var(--ivory);
+}
+
+.about-approach h2 {
+  text-align: center;
+  color: var(--gold);
+  margin-bottom: 32px;
+}
+
+.about-approach p {
+  line-height: 1.8;
+}
+
+.about-quote {
+  margin: 38px auto;
+  padding: 24px;
+  border-top: var(--line);
+  border-bottom: var(--line);
+  text-align: center;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.5;
+  font-style: italic;
+  color: var(--gold);
+}
+
+.about-signature {
+  margin-top: 30px;
+  color: var(--gold);
+  font-size: 1.35rem;
+  font-style: italic;
+}
+
+/* CLOSING INVITATION */
+
+.about-invitation {
+  padding: 50px 24px;
+  text-align: center;
+  background: var(--ivory);
+  color: var(--ink);
+}
+
+.about-invitation h2 {
+  color: var(--midnight);
+}
+
+.about-invitation .ornament {
+  color: var(--gold-dark);
+  margin-top: 0;
+}
+
+.about-invitation .primary-button {
+  background: var(--plum);
+  color: var(--ivory);
+}
+
+.about-invitation .primary-button:hover {
+  background: var(--deep-violet);
+}
+
+.about-invitation .secondary-button {
+  color: var(--plum);
+}
+
+.about-page .site-footer {
+  margin-top: 0;
+}
+
+/* ABOUT PAGE — TABLET */
+
+@media (max-width: 800px) {
+
+  .about-page .about-inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-page .about-photo img {
+    max-width: 320px;
+  }
+
+  .about-purpose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-card {
+    flex: 0 1 calc((100% - 22px) / 2);
+  }
+
+}
+
+/* ABOUT PAGE — MOBILE */
+
+@media (max-width: 600px) {
+
+  .about-hero {
+    padding: 40px 18px 25px;
+  }
+
+  .about-page .about-wrapper,
+  .about-philosophy,
+  .about-purpose,
+  .pillars-section,
+  .about-approach,
+  .about-invitation {
+    padding: 36px 18px;
+  }
+
+  .about-page .about-intro,
+  .purpose-card {
+    padding: 24px;
+  }
+
+  .pillar-card {
+    flex: 0 1 100%;
+    padding: 24px;
+  }
+
+  .about-quote {
+    padding: 20px 8px;
+  }
+
+}
+
+/* END OF ABOUT PAGE STYLING */
