@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -15,6 +14,35 @@
   <title>Book a Session | Sacred Integration with Ruthie</title>
 
   <link rel="stylesheet" href="assets/css/main.css">
+
+
+
+  <style>
+    .cosmic-booking-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.25rem;
+      margin-bottom: 1rem;
+      border: 1px solid currentColor;
+      border-radius: 12px;
+    }
+    .cosmic-booking-card h4 { margin: 0 0 .35rem; }
+    .cosmic-booking-card p { margin: .35rem 0; }
+    .cosmic-booking-meta { font-weight: 600; }
+    .cosmic-booking-action {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: .65rem 1.05rem; border-radius: 999px;
+      background: #392744; color: #fff; text-decoration: none;
+      white-space: nowrap; font-weight: 600;
+    }
+    .cosmic-booking-action:hover, .cosmic-booking-action:focus-visible { background: #624471; }
+    @media (max-width: 560px) {
+      .cosmic-booking-card { grid-template-columns: 1fr; }
+      .cosmic-booking-action { justify-self: start; }
+    }
+  </style>
 
 </head>
 
@@ -437,10 +465,10 @@
 
               <div>
 
-                <h3>Astrology</h3>
+                <h3>Cosmic Influence Readings</h3>
 
                 <p class="category-description">
-                  Explore your chart and personal cycles.
+                  Explore astrology, numerology, Human Design and personal cycles.
                 </p>
 
               </div>
@@ -454,6 +482,18 @@
           </div>
 
           <div class="category-body">
+
+            <!-- Cosmic Influence Reading: direct Acuity booking, independent of book.js. -->
+            <article class="cosmic-booking-card">
+              <div>
+                <h4>Cosmic Influence Reading</h4>
+                <p class="cosmic-booking-meta">90 minutes • $155</p>
+                <p>Explore the interconnected themes of Astrology, Numerology and Human Design in one personalized reading. Discover natural strengths, inner motivations, recurring patterns and opportunities for conscious integration and self-understanding.</p>
+              </div>
+              <a class="cosmic-booking-action"
+                 href="https://app.acuityscheduling.com/schedule.php?owner=38371407&amp;appointmentType=102168095"
+                 aria-label="Book a Cosmic Influence Reading">Book Now →</a>
+            </article>
 
             <div class="session-card"
                  data-session="astro-birth">
@@ -938,4 +978,3 @@
 </body>
 
 </html>
-
