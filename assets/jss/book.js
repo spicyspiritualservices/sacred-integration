@@ -1,4 +1,3 @@
-
 /* ==========================================
    SACRED INTEGRATION WITH RUTHIE
    Booking Page Functionality
@@ -444,14 +443,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
     "circle-spiritual-dev": {
 
-      title: "Spiritual Development Circle",
+      title: "The Sacred Development Circle",
 
-      meta: "Mondays • 8 PM EST • $15",
+      meta: "First Monday monthly • 7:30–10 PM Eastern • 2.5 hours • $25",
 
       description:
-        "A community-oriented space for intuitive development, psychic practice, experiential learning and supportive connections.\n\nParticipants are encouraged to explore their abilities, exchange constructive feedback and develop confidence within a respectful environment. Please check the current event schedule for available dates.",
+        "A monthly immersive experience for personal and professional spiritual development. Each gathering combines educational discussion, guided exercises, psychic and mediumistic practice, constructive feedback and community connection.\n\nEach month introduces a different focus to develop awareness, discernment, ethical practice and confidence. All experience levels are welcome.\n\nFirst gathering: Monday, January 4, 2027, 7:30–10 PM EST via Zoom. January focus: Intuition, Imagination & Discernment.",
 
-      url: appointmentURL(89067946)
+      url: appointmentURL(102199216)
 
     }
 
@@ -731,4 +730,3 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* END OF BOOKING JAVASCRIPT */
-
