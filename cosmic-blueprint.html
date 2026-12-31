@@ -32,6 +32,31 @@ main{max-width:1150px;padding:0 24px 60px;margin:auto}.hero{display:grid;grid-te
 @media(max-width:600px){.site-header .nav{gap:2px 16px}.site-header .nav a{font-size:.87rem;min-height:40px}.calculator-nav{gap:4px 16px;justify-content:flex-start}.calculator-nav a{font-size:.9rem}}
 /* Longer educational interpretations remain readable on narrow screens. */
 .placement-heading{margin-top:22px}.placement-reading{border-top:1px solid #e4d7e0;padding:10px 0}.placement-reading summary{cursor:pointer;font-weight:bold;color:#684577}.placement-reading p{margin:8px 0}.integration-list{font-size:.93rem;line-height:1.5;padding-left:20px;margin:8px 0 14px}.integration-list li{margin-bottom:8px}.hd-summary .prompt{margin-top:12px}.hd-summary .description{margin-bottom:8px}.numerology-birth-results .result{justify-content:flex-start}.chart-table{min-width:400px}
+
+/* Mobile birth details: constrain native date/time controls and grid tracks. */
+@media (max-width: 600px) {
+  #birth-form, #birth-form .field { min-width: 0; max-width: 100%; }
+  #birth-form > .form-row, #birth-form .advanced-inputs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #birth-form input, #birth-form select {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    font-size: 16px;
+  }
+  #birth-form input[type="date"], #birth-form input[type="time"] {
+    -webkit-appearance: none;
+    appearance: none;
+    text-align: left;
+  }
+  #birth-form input::-webkit-date-and-time-value {
+    min-width: 0;
+    text-align: left;
+  }
+}
 </style>
 </head>
 <body>
@@ -62,7 +87,7 @@ main{max-width:1150px;padding:0 24px 60px;margin:auto}.hero{display:grid;grid-te
 <section class="panel" id="birth" aria-labelledby="birth-title">
 <div class="panel-head"><h2 id="birth-title">Your birth details</h2><p>Enter your information once to calculate across all three systems. Birth date alone is enough for your life path, personal year and an estimated Sun sign. Add the exact time and city for your complete astrology and Human Design results.</p></div>
 <div class="panel-body">
-<form id="birth-form"><div class="form-row"><div class="field"><label for="dob">Date of birth</label><input id="dob" type="date" min="0001-01-01" required autocomplete="off"></div></div><div class="advanced-inputs"><div class="field"><label for="birth-time">Exact birth time <span class="optional">(optional)</span></label><input id="birth-time" type="time" autocomplete="off"><small>Use local time at your birthplace.</small></div><div class="field"><label for="city-search">Search birth city <span class="optional">(optional)</span></label><input id="city-search" type="search" placeholder="e.g. Far Rockaway" autocomplete="off"><small id="city-match">Search locally, then choose the correct match.</small></div><div class="field"><label for="birth-city">Matching locations</label><select id="birth-city"><option value="">Search for your city first</option></select></div></div><div class="field" id="offset-wrap" hidden><label for="offset-choice">Clock-change offset</label><select id="offset-choice"></select></div><div class="form-actions"><button class="button" type="submit">Calculate my blueprint</button></div><div class="form-actions"><button class="button secondary" type="reset">Clear birth details</button></div><p class="form-error" id="birth-error" role="alert"></p></form>
+<form id="birth-form"><div class="form-row"><div class="field"><label for="dob">Date of birth</label><input id="dob" type="date" min="0001-01-01" required autocomplete="off"></div></div><div class="advanced-inputs"><div class="field"><label for="birth-time">Exact birth time <span class="optional">(optional)</span></label><input id="birth-time" type="time" autocomplete="off"><small>Use local time at your birthplace.</small></div><div class="field"><label for="city-search">Search birth city <span class="optional">(optional)</span></label><input id="city-search" type="search" placeholder="e.g. New York" autocomplete="off"><small id="city-match">Search locally, then choose the correct match.</small></div><div class="field"><label for="birth-city">Matching locations</label><select id="birth-city"><option value="">Search for your city first</option></select></div></div><div class="field" id="offset-wrap" hidden><label for="offset-choice">Clock-change offset</label><select id="offset-choice"></select></div><div class="form-actions"><button class="button" type="submit">Calculate my blueprint</button></div><div class="form-actions"><button class="button secondary" type="reset">Clear birth details</button></div><p class="form-error" id="birth-error" role="alert"></p></form>
 <p class="sr-only" id="birth-status" role="status"></p><p class="helper" id="advanced-status" role="status"></p>
 
 </div></section>
